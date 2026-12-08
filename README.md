@@ -7,6 +7,8 @@ data never passes through it.
 
 Kotlin, Ktor (Netty), kotlinx.serialization. Deployed on Render.
 
+Android app: [paircanvas](https://github.com/anew-bhav/paircanvas).
+
 ## Design
 
 The server is built around one idea: **losing a socket is not the same as leaving.** Mobile
@@ -41,7 +43,7 @@ All messages are JSON over `/ws`, tagged by `type`.
 | peer ↔ peer | `offer`, `answer`, `ice` | WebRTC negotiation, relayed within the current epoch |
 
 The wire types live in [`SignalingMessage.kt`](src/main/kotlin/SignalingMessage.kt), which is
-shared verbatim with the client.
+shared verbatim with the [Android client](https://github.com/anew-bhav/paircanvas).
 
 ## HTTP endpoints
 
